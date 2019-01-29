@@ -5,7 +5,7 @@ The Spell Checker module has two different configurations. The first allows one 
 
 # Spell Checker Settings
 
-To change the _**Spell Checker**_ module settings, open the main menu and go to _**Settings-> Settings Panel**_. When the _**Settings**_ dialog opens navigate to _**Launcher**_. As shown below:
+To change the _**Spell Checker**_ module settings, open the main menu and go to _**Settings ➝ Settings Panel**_. When the _**Settings**_ dialog opens navigate to _**Launcher**_. As shown below:
 
 <p align="center">
   <br />
