@@ -5,8 +5,8 @@
 1. [Basic Usage](#Basic-Usage)
 1. [Clipboard Support](#Clipboard-Support)
 1. [Module Configuration](#Module-Configuration)
-1. [Spell Checker Settings](#Spell-Checker-Settings)
-1. [Quick Launcher Settings](#Quick-Launcher-Settings)
+    * [Spell Checker Settings](#Spell-Checker-Settings)
+    * [Quick Launcher Settings](#Quick-Launcher-Settings)
 
 # Loading the Module
 
@@ -50,7 +50,7 @@ These are all the dictionaries provided for aspell in Ubuntus repo and available
 
 To use, open Moskha's Quick Launcher. It can be opened from the menu or from several key board shortcuts by default in Moksha (_**ALt-Esc**_ or _**Ctrl-Alt-Space**_)
 
-Now type 's ' wihout the single quotes. Be sure to include the space!
+Now type 's ' without the single quotes. Be sure to include the space! The string 's ' is known as the trigger string and it is this sequence of characters that calls the spell checker plugin. We will see latter that this string can be changed to whatever you wish. 
 
 The prompt will change to a colon, indicating the Spell Checker plugin is active. Type the word you wish spelling suggestions for, as best you can spell it. A spelling suggestions list will appear as you type :)
 
@@ -64,7 +64,9 @@ The prompt will change to a colon, indicating the Spell Checker plugin is active
 
 _coming soon_
 
-# Module Configuration 
+# Module Configuration
+
+This module has two different configurations. The first allows one to set which app to use as the dictionary, either _aspell_ or _hunspell_ and further allows one to change the language the dictionary is using. The second is a configuration of the Quick launcher itself. The latter includes enabling or disabling the module, changing the trigger string which executes the spell checker and more.
 
 ## Spell Checker Settings
 
