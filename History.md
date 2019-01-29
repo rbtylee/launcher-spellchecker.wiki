@@ -3,14 +3,14 @@ Early releases of Bodhi Linux, which were e17 based, had this module installed b
 _**Why you might ask?**_
 
 Probably the main reason is that our users didn't ask for it back. If they would have we would have found the source code and added it to our repos. Just as we usually do when users request software. I noticed the module was gone as well as all the other everything plugin modules. The _Run Everything_ Module originally had a number of plugins which extended its functionality:
-* everything-aspell
-* everything-mpris
-* everything-pidgin
-* everything-places
-* everything-shotgun
-* everything-tracker
-* everything-wallpaper
-* everything-websearch
+* _everything-aspell_
+* _everything-mpris_
+* _everything-pidgin_
+* _everything-places_
+* _everything-shotgun_
+* _everything-tracker_
+* _everything-wallpaper_
+* _everything-websearch_
 
 These modules regularly gave us problems, as some ceased to work and often went unfixed. So while I noticed the absence of _everything-aspell_, I thought it was broke like the rest. Bear in my mind back then I knew little about e development or writing code using [EFL](https://www.enlightenment.org/about-efl.md), so I seldom looked at the code for such things with the goal of fixing or modifying it myself. I was however beginning to learn EFL programming as I felt it would help the Bodhi community. And with the fork of e17 into Moksha, this need became urgent.
 
