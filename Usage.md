@@ -4,7 +4,7 @@
 1. [Installing a dictionary](#Installing-a-dictionary)
 1. [Basic Usage](#Basic-Usage)
 1. [Clipboard Support](#Clipboard-Support)
-1. [Module Configuration](#Module Configuration)
+1. [Module Configuration](#Module-Configuration)
 1. [Spell Checker Settings](#Spell-Checker-Settings)
 1. [Quick Launcher Settings](#Quick-Launcher-Settings)
 
