@@ -1,11 +1,16 @@
-<p align="center">
-   <i>I Stand on the shoulders of giants.<\i>
-<\p>
-
 Full credit for the original code of this module go the enlightenment developers:
 
-    * Gustavo Barbieri
-    * Hannes Janetzek
+* _**Gustavo Barbieri**_
+* _**Hannes Janetzek**_
 
 and any others than may have committed on this module.
+
+<p align="center">
+  <br />
+  <i>I Stand on the shoulders of giants.<\i>
+  <br />
+  <img src="https://i.imgur.com/R5dg2wT.png" alt="Module Settings">
+  <br />
+
+</p>
 . 
