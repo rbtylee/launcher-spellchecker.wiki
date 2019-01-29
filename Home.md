@@ -1,5 +1,7 @@
 Welcome to the launcher-spellchecker wiki!
 
+# Introduction
+
 The _Spell Checker_ Module is a plugin for [Moksha's](https://github.com/JeffHoogland/moksha) _Quick Launcher_. This plugin extends the functionality of the _Quick Launcher_ to check the spelling of words. It uses either aspell or hunspell as a backend and supports multiple languages. Considering [Bodhi Linux](https://www.bodhilinux.com/) is the only distro  using the Moksha window manager, this wiki is intended primarily for Bodhi Linux users.
 
 <p align="center">
