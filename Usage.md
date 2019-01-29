@@ -23,7 +23,7 @@ In the _**Module Settings**_ Dialog that opens, click on the _**Launcher**_ Tab 
 
 Click _**Load**_ and then _**Close**_. The Module is now loaded and available for usage.
 
-### Installing a dictionary
+# Installing a dictionary
 
 This module, by default, uses the program [GNU Aspell](http://aspell.net/) to provide the spelling suggestions. It can also be configured to use another application [hunspell](http://hunspell.github.io/). More on that latter.
 
@@ -45,7 +45,7 @@ Now hit the Tab key twice. Bashes auto-completion feature will provide a list of
 
 These are all the dictionaries provided for aspell in Ubuntus repo and available to Bodhi users. Now complete the package name on the command line. Pictured above, I have chosen the English dictionary, aspell-en. If you are unsure what aspell package provides the dictionary for the language you need either search for it on the internet or ask on our [Forums](https://www.linuxquestions.org/questions/bodhi-92/).
 
-### Basic Usage
+# Basic Usage
 
 To use, open Moskha's Quick Launcher. It can be opened from the menu or from several key board shortcuts by default in Moksha (_**ALt-Esc**_ or _**Ctrl-Alt-Space**_)
 
@@ -63,7 +63,7 @@ The prompt will change to a colon, indicating the Spell Checker plugin is active
 
 _coming soon_
 
-### Spell Checker Settings
+# Spell Checker Settings
 
 <p align="center">
   <br />
@@ -71,7 +71,7 @@ _coming soon_
   <br />
 </p>
 
-### Quick Launcher Settings
+# Quick Launcher Settings
 
 _coming soon_
 
