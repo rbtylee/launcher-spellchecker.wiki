@@ -3,9 +3,6 @@
 1. [Loading the Module](#Loading-the-Module)
 1. [Basic Usage](#Basic-Usage)
 1. [Clipboard Support](#Clipboard-Support)
-1. [Module Configuration](#Module-Configuration)
-    * [Spell Checker Settings](#Spell-Checker-Settings)
-    * [Quick Launcher Settings](#Quick-Launcher-Settings)
 
 # Loading the Module
 
