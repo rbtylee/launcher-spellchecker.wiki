@@ -1,13 +1,13 @@
 ### Navigate this page:
 
-1. Loading the Module
-1. Installing a dictionary
-1. Basic Usage
-1. Clipboard Support
-1. Spell Checker Settings
-1. Quick Launcher Settings
+1. [Loading the Module](#Loading-the-Module)
+1. [Installing a dictionary](#Installing-a-dictionary)
+1. [Basic Usage](#Basic-Usage)
+1. [Clipboard Support](#Clipboard-Support)
+1. [Spell Checker Settings](#Spell-Checker-Settings)
+1. [Quick Launcher Settings](#Quick-Launcher-Settings)
 
-### Loading the Module
+# Loading the Module
 
 After you have installed the spellchecker module (package **_**moksha-module-spellchecker**_** in the [Bodhi Linux](https://www.bodhilinux.com/) repos), you must load the module.
 
