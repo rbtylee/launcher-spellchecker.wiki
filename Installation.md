@@ -39,11 +39,9 @@ These are all the dictionaries provided for aspell in Ubuntus repo and available
 
 # Installing Hunspell
 
-If you are planning on using hunspell, naturally it also needs installed. 
-
 >    _This step is optional if you have no need of hunspell or any of it language dictionaries._
 
-The command below install hunspell and the American English language dictionary.
+If you are planning on using hunspell, naturally it also needs installed. The command below install hunspell and the American English language dictionary:
 
 `sudo apt install hunspell hunspell-en-us `
 
