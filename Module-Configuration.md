@@ -21,7 +21,7 @@ Click _**Launcher Plugin: Spell Checker**_ and the _**Spell Checker Settings**_ 
   <br />
 </p>
 
-As you can see now one can change language dictionaries, as well as choose the dictionary app, _**aspell**_ or _**hunspell**_. Pretty straightforward.
+As you can see above one can change language dictionaries, as well as choose the dictionary app, _**aspell**_ or _**hunspell**_. Pretty straightforward.
 
 # Quick Launcher Settings
 
