@@ -59,7 +59,7 @@ The prompt will change to a colon, indicating the Spell Checker plugin is active
   <br />
 </p>
 
-### Clipboard Support
+# Clipboard Support
 
 _coming soon_
 
