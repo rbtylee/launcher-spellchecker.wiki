@@ -1,1 +1,30 @@
 Welcome to the launcher-spellchecker wiki!
+
+# Introduction
+
+This module is a plugin for [Moksha's](https://github.com/JeffHoogland/moksha) Quick Launcher to check the spelling of words. It uses either aspell or hunspell as a backend and supports multiple languages. Considering [Bodhi Linux](https://www.bodhilinux.com/) is the only distro  using the Moksha window manager, this wiki is intended primarily for Bodhi Linux users.
+
+<p align="center">
+  <br />
+  <img src="https://i.imgur.com/WSQErOl.png" alt="Screen Shot">
+  <br />
+</p>
+
+The module itself is simple enough to install and use, at least for those of us familiar with Moksha and its e17 roots. But as Bodhi gains in popularity we attract more and more users completely unfamiliar with the enlightenment interface. This guide is for them and to provide a link for users seeking help on our forums or elsewhere.
+
+# History
+
+Early releases of Bodhi Linux, which were e17 based, had this module installed by default or at least available in our repos. It was known by a different name however: _everything-aspell_. When the Bodhi Team decided to fork e17 with the release of Bodhi 4.0, the module _Run Everything_ (usually shortened to Everything) got renamed to _Quick Launcher_. It is was felt that this new name was more intuitive to new users. Unfortunately, Moksha's Source code still contains references to Everything referring to this module. Some of this is still visible to the end user in our GUI and at some point this 'issue' will be fixed. At this point this module got lost in the change.
+
+_**Why you might ask?**_
+
+Probably the main reason is that users didn't ask for it back, if they would have we would have found the source code and added it to our repos. Just as we usually do when users request software.
+
+But there is another reason and a fairy good one at that: Upstream changes. Originally Bodhi was enlightenment based and really can still be considered enlightenment based as Moksha is truthfully e17 with only minor changes. Back then the enlightenment developers had two sets of code (not counting the EFL libraries) which Bodhi utilized The code for e17 and the code for extra modules for use with e17. The latter was known as E-MODULES-EXTRA. Early in e17s history the module _everything-aspell_ was a part of e17 itself and hence found in the e17 code. Latter for reasons unclear to me this module was moved to the  E-MODULES-EXTRA source code. 
+
+Back then all the enlightenment code was found in a subversion repo at Sourceforge. Now at some point the enlightenment developers moved all their code to there own repo based on git. 
+
+
+
+
+It is a resurrection of the old e17 everything-aspell module with only minor Bodhi specific changes. With enough demand, support and time willing I plan on taking over maintaining this module as it is currently unmaintained but rather cool.
