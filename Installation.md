@@ -27,7 +27,7 @@ Ensure that you have aspell as well as an aspell dictionary installed. In Bodhi 
   <br />
 </p>
 
-From your Menu, open terminology (Menu ➝ Applications ➝ System Tools ➝ Terminology).
+Open terminology (_**Menu ➝ Applications ➝ System Tools ➝ Terminology**_).
 
 If you are unsure of the name of the dictionary you wish to install, type:
 
