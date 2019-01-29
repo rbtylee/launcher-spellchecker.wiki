@@ -26,7 +26,7 @@ It should be noted here that the _Quick Launcher_ Module itself has to be loaded
 
 To use, open Moskha's Quick Launcher. It can be opened from the menu or from several key board shortcuts by default in Moksha (_**Alt+Esc**_ , _**Ctrl+Alt+Space**_ or _**Win+Space**_)
 
-Now type 's ' without the single quotes. Be sure to include the space! The string 's ' is known as the trigger string and it is this sequence of characters that calls the spell checker plugin. We will see latter that this string can be changed to whatever you wish. 
+Now type 's ' without the single quotes. Be sure to include the space! The string 's ' is known as the **trigger string** and it is this sequence of characters that calls the spell checker plugin. We will see latter that this string can be changed to whatever you wish. 
 
 The prompt will change to a colon, indicating the Spell Checker plugin is active. Type the word you wish spelling suggestions for, as best you can spell it. A spelling suggestions list will appear as you type :)
 
