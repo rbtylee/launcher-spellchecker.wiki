@@ -20,7 +20,7 @@ In the _**Module Settings**_ Dialog that opens, click on the _**Launcher**_ Tab 
 
 Click _**Load**_ and then _**Close**_. The Module is now loaded and available for usage.
 
-It should be noted here that the _Quick Launcher_ Module itself has to be loaded, called _**Everything (Starter)**_ in the image above. It is loaded by default in Bodhi. If for some reason it is not loaded you must load it also before you can use the Spell Checker plugin.
+It should be noted here that the _Quick Launcher_ Module itself has to be loaded, called _**Everything (Starter)**_ in the image above. It is loaded by default in Bodhi. If for some reason it is not loaded, you must load it also before you can use the Spell Checker plugin.
 
 # Basic Usage
 
