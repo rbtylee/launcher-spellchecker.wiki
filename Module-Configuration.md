@@ -5,11 +5,23 @@ This module has two different configurations. The first allows one to set which 
 
 # Spell Checker Settings
 
+To change the _**Spell Checker**_ module settings, open the main menu and go to _**Settings-> Settings Panel**_. When the _**Settings**_ dialog opens navigate to _**Launcher**_. As shown below:
+
+<p align="center">
+  <br />
+  <img src="https://i.imgur.com/Rm0lyWB.jpg">
+  <br />
+</p>
+
+Click _**Launcher Plugin: Spell Checker**_ and the _**Spell Checker Settings**_ dialog should open as pictured below:
+
 <p align="center">
   <br />
   <img src="https://i.imgur.com/yMfvFcd.jpg">
   <br />
 </p>
+
+As you can see now one can change language dictionaries, as well as choose the dictionary app, _**aspell**_ or _**hunspell**_. Pretty straightforward.
 
 # Quick Launcher Settings
 
