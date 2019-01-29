@@ -1,5 +1,11 @@
-# Usage
+### Navigate this page:
 
+1. Loading the Module
+1. Installing a dictionary
+1. Basic Usage
+1. Clipboard Support
+1. Spell Checker Settings
+1. Quick Launcher Settings
 
 ### Loading the Module
 
