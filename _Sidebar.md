@@ -3,3 +3,4 @@
 * [Usage](https://github.com/rbtylee/launcher-spellchecker/wiki/Usage)
 * [Module Configuration](https://github.com/rbtylee/launcher-spellchecker/wiki/Module-Configuration)
 * [History](https://github.com/rbtylee/launcher-spellchecker/wiki/History)
+* [Credits](https://github.com/rbtylee/launcher-spellchecker/wiki/Credits)
