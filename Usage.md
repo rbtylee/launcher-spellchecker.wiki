@@ -65,7 +65,11 @@ _coming soon_
 
 ### Spell Checker Settings
 
-_coming soon_
+<p align="center">
+  <br />
+  <img src="https://i.imgur.com/yMfvFcd.jpg">
+  <br />
+</p>
 
 ### Quick Launcher Settings
 
