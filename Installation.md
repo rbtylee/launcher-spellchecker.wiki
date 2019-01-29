@@ -2,7 +2,7 @@
 
 # Installing a dictionary
 
-This module, by default, uses the program [GNU Aspell](http://aspell.net/) to provide the spelling suggestions. It can also be configured to use another application [hunspell](http://hunspell.github.io/). More on that latter.
+This module, by default, uses the program [_GNU Aspell_](http://aspell.net/) to provide the spelling suggestions. It can also be configured to use another application [_hunspell_](http://hunspell.github.io/). More on that latter.
 
 Ensure that you have aspell as well as an aspell dictionary installed. In Bodhi Linux, installing _**moksha-module-spellchecker**_ installs aspell but does not install any dictionaries. Use whatever tools you are comfortable with to install the aspell dictionary you wish. For the purposes of this guide I will be using the apt command and the default Bodhi terminal, terminology. If you don't use Bodhi and/or prefer another terminal open what ever terminal you are comfortable with. If your are unsure of the name of the dictionary you wish to install, don't worry. 
 
