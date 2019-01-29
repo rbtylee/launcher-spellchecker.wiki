@@ -10,5 +10,5 @@ This module is a plugin for [Moksha's](https://github.com/JeffHoogland/moksha) Q
   <br />
 </p>
 
-The module itself is simple enough to install and use, at least for those of us familiar with Moksha and its e17 roots. But as Bodhi gains in popularity we attract more and more users completely unfamiliar with the enlightenment interface. This guide is for them and to provide a link for users seeking help on our forums or elsewhere.
+The module itself is simple enough to install and use, at least for those of us familiar with Moksha and its e17 roots. But as Bodhi gains in popularity we attract more and more users completely unfamiliar with the enlightenment interface. This guide is for them and to provide a reference for users seeking help on our forums or elsewhere.
 
