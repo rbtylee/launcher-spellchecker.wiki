@@ -1,4 +1,18 @@
+1. [Installation in Bodhi Linux](#Installation-in-bodhi-linux)
+1. [Installation in other distros](#Installation-in-other-distros)
 1. [Installing a dictionary](#Installing-a-dictionary)
+
+# Installation in Bodhi Linux
+
+In Bodhi, installing this module along with an English dictionary is as simple as:
+
+`sudo apt install moksha-module-spellchecker aspell-en`
+
+# Installation in other distros
+
+Don't use Bodhi but still use Moksha? Then unless this module has been packaged for your distro, I am afraid you are going to have to compile it from the source code. See our [README.md](https://github.com/rbtylee/launcher-spellchecker/blob/master/README.md) file for information on that.
+
+>_The rest of this guide will be assuming you are using Bodhi or at least another _Debian_ or _Ubuntu_ derived distro and are using Bash as your default shell. If this is not true for you, you need to adjust the commands given below and the instructions to your distro and/or shell._
 
 # Installing a dictionary
 
