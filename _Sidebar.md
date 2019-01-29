@@ -1,4 +1,5 @@
 * [Introduction](https://github.com/rbtylee/launcher-spellchecker/wiki)
 * [Installation](https://github.com/rbtylee/launcher-spellchecker/wiki/Installation)
 * [Usage](https://github.com/rbtylee/launcher-spellchecker/wiki/Usage)
+* [Module Configuration](https://github.com/rbtylee/launcher-spellchecker/wiki/Module-Configuration)
 * [History](https://github.com/rbtylee/launcher-spellchecker/wiki/History)
