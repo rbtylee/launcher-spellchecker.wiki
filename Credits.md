@@ -9,7 +9,9 @@ and any others than may have committed on this module.
   <br />
   <i>I Stand on the shoulders of giants.<\i>
   <br />
-  <img src="https://i.imgur.com/R5dg2wT.png" alt="Module Settings">
+  <a href="https://www.enlightenment.org/">
+      <img src="https://i.imgur.com/R5dg2wT.png" alt="Module Settings">
+ </a>
   <br />
 
 </p>
