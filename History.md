@@ -4,7 +4,7 @@ This is auxiliary text explaining the history and context of the _**everything-a
 ***
 
 
-Early releases of Bodhi Linux, which were e17 based, had this module installed by default or at least available in our repos. It was known by a different name however: _**everything-aspell**_. When the Bodhi Team decided to fork e17 with the release of Bodhi 4.0, the module _Run Everything_ (usually shortened to _Everything_) got renamed to _Quick Launcher_. It is was felt that this new name was more intuitive to new users. Unfortunately, Moksha's Source code still contains references to Everything referring to this module. Some of this is still visible to the end user in our GUI. At some time, hopefully, this 'issue' will be fixed. At this point the module _**everything-aspell**_ got lost in the change.
+Early releases of Bodhi Linux, which were e17 based, had this module installed by default or at least available in our repos. It was known by a different name however: _**everything-aspell**_. When the Bodhi Team decided to fork e17 with the release of Bodhi 4.0, the module _Run Everything_ (usually shortened to _Everything_) got renamed to _Quick Launcher_. It is was felt that this new name was more intuitive to new users. Unfortunately, Moksha's Source code still contains references to Everything referring to this module. Some of this is still visible to the end user in our GUI. At some time, hopefully, this '_issue_' will be fixed. At this point the module _**everything-aspell**_ got lost in the change.
 
 _**Why you might ask?**_
 
