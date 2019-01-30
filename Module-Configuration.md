@@ -25,7 +25,33 @@ As you can see above one can change language dictionaries, as well as choose the
 
 # Quick Launcher Settings
 
-_coming soon_
+To change how the settings _**Quick Launcher**_ itself stores for  _**Spell Checker**_, once again open the main menu( _**Settings ➝ Settings Panel**_.) When the _**Settings**_ dialog opens, as before, navigate to _**Launcher**_. As shown below:
 
+<p align="center">
+  <br />
+  <img src="https://i.imgur.com/4zPK8Kr.jpg">
+  <br />
+</p>
 
+This time select _**Everything Configuration**_ and the _**Everything Settings**_ dialog should open displaying the _**General Settings**_ as pictured below:
+
+<p align="center">
+  <br />
+  <img src="https://i.imgur.com/cd6l7Tc.jpg">
+  <br />
+  <br />
+</p>
+
+We are hunting for the _**Spell Checker**_ plugin settings so after inspecting the _**General Settings**_ to ensure they are to our satisfaction select the _**Plugins**_ Tab. This tab lets us change the settings for all install _**Quick Launcher**_ plugins. Now scroll down the list of available plugins until you find and select _**Spell Checker**_. We can now see _**Quick Launchers**_ configuration for the Spell Checker plugin, shown below:
+
+<p align="center">
+  <br />
+  <img src="https://i.imgur.com/J6ZPDS5.jpg">
+  <br />
+  <br />
+</p>
+
+The most note worthy settings is the _**Plugin Trigger**_ string, shown as '_s _' . Recall our previous discussion of trigger string in [Usage](https://github.com/rbtylee/launcher-spellchecker/wiki/Usage). Here you can change it what ever you wish. Originally, the enlightenment developers coded this module to use '_aspell_ ' as a trigger by default.
+
+The function of the rest of the options should be clear, if not play around with changing them to see what happens. Some options like the _**Plugin View**_ really don't apply. These options only really apply to plugins that are capable of displaying Icons and this is hardly even applicable to text like spelling suggestions.
 
