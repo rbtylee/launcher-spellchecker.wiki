@@ -3,7 +3,7 @@ Full credit for the original code of this module go the enlightenment developers
 * _**Gustavo Barbieri**_
 * _**Hannes Janetzek**_
 
-and any others than may have committed on this module.
+and any others that may have committed on this module.
 
 <p align="center">
   <br />
