@@ -51,7 +51,7 @@ We are hunting for the _**Spell Checker**_ plugin settings so after inspecting t
   <br />
 </p>
 
-The most note worthy settings is the _**Plugin Trigger**_ string, shown as '_s _' . Recall our previous discussion of trigger string in [Usage](https://github.com/rbtylee/launcher-spellchecker/wiki/Usage). Here you can change it what ever you wish. Originally, the enlightenment developers coded this module to use '_aspell_ ' as a trigger by default.
+The most noteworthy setting is the _**Plugin Trigger**_ string, shown as '_s _'. Recall our previous discussion of trigger string in [Usage](https://github.com/rbtylee/launcher-spellchecker/wiki/Usage). Here you can change it whatever you wish. Originally, the enlightenment developers coded this module to use '_aspell_ ' as a trigger by default.
 
 The function of the rest of the options should be clear, if not play around with changing them to see what happens. Some options like the _**Plugin View**_ really don't apply. These options only apply to plugins that are capable of displaying Icons and this is hardly even applicable to text like spelling suggestions.
 
