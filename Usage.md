@@ -8,7 +8,7 @@
 
 After you have [Installed](https://github.com/rbtylee/launcher-spellchecker/wiki/Installation) the spellchecker module (package **_**moksha-module-spellchecker**_** in the [Bodhi Linux](https://www.bodhilinux.com/) repos), you must load the module.
 
-Right click an empty spot on your Desktop and in the Main Menu go to _**Settings**_ and click on **_Modules_**.
+Right-click an empty spot on your Desktop and in the Main Menu go to _**Settings**_ and click on **_Modules_**.
 
 In the _**Module Settings**_ Dialog that opens, click on the _**Launcher**_ Tab at the top and select _**Spell Checker**_ as pictured below:
 
@@ -24,9 +24,9 @@ It should be noted here that the _Quick Launcher_ Module itself has to be loaded
 
 # Basic Usage
 
-To use, open Moskha's Quick Launcher. It can be opened from the menu or from several key board shortcuts by default in Moksha (_**Alt+Esc**_ , _**Ctrl+Alt+Space**_ or _**Win+Space**_)
+To use, open Moskha's Quick Launcher. It can be opened from the menu or from several keyboard shortcuts by default in Moksha (_**Alt+Esc**_ , _**Ctrl+Alt+Space**_ or _**Win+Space**_)
 
-Now type 's ' without the single quotes. Be sure to include the space! The string 's ' is known as the **trigger string** and it is this sequence of characters that calls the spell checker plugin. We will see [latter](https://github.com/rbtylee/launcher-spellchecker/wiki/Module-Configuration#Quick-Launcher-Settings) that this string can be changed to whatever you wish. 
+Now type 's ' without the single quotes. Be sure to include the space! The string 's ' is known as the **trigger string** and it is this sequence of characters that call the spell checker plugin. We will see [latter](https://github.com/rbtylee/launcher-spellchecker/wiki/Module-Configuration#Quick-Launcher-Settings) that this string can be changed to whatever you wish. 
 
 The prompt will change to a colon, indicating the Spell Checker plugin is active. Type the word you wish spelling suggestions for, as best you can spell it. A spelling suggestions list will appear as you type :)
 
